@@ -1,0 +1,25 @@
+Pack PWA "Position" / "Localisation"
+=====================================
+
+Contenu
+-------
+- index.html : votre code, avec les balises PWA ajoutées dans le <head>
+  et l'enregistrement du service worker. Le reste est inchangé.
+- manifest.json : repris du vôtre (nom "Localisation", start_url "."),
+  avec les vraies tailles d'icônes et theme_color #007bff (votre bleu).
+- sw.js : service worker pour le fonctionnement hors ligne des fichiers de base.
+- style.css, Regulation.css, stylevideo.css : inchangés.
+- favicon.ico : 16, 32 et 48 px.
+- Images/ : icone.png (1024, comme avant), position-16x16.png à
+  position-1024x1024.png (18 formats transparents),
+  maskable-192x192.png et maskable-512x512.png (fond blanc, marge de
+  sécurité), apple-touch-icon.png (180, fond blanc).
+
+Installation
+------------
+Décompressez l'archive par-dessus votre dossier actuel, en gardant vos
+fichiers arriereplan.png et Terrequitourne.mp4 : ils sont toujours
+référencés par index.html mais n'étaient pas dans les fichiers envoyés,
+ils ne sont donc pas dans ce pack.
+
+La PWA doit être servie en HTTPS (ou sur localhost) pour être installable.
